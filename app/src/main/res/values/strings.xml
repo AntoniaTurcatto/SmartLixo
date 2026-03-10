@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">SmartLixo</string>
+
+    <string name="vidro">Vidro</string>
+    <string name="plastico">Plástico</string>
+    <string name="papel">Papel</string>
+    <string name="metal">Metal</string>
+    <string name="organico">Organico</string>
+    <string name="nao_reciclavel">Não Reciclável</string>
+    <string name="madeira">Madeira</string>
+    <string name="perigoso">Perigoso</string>
+    <string name="hospitalar">Hospitalar</string>
+
+    <string name="text1_vidro">O vidro é depositado nos contentores de cor verde.</string>
+    <string name="text2_vidro">Exemplo de lixos desse tipo: qualquer material/objeto de vidro</string>
+    <string name="text3_vidro">O vidro, se descartado no ambiente não o polui, uma vez que seu material é inerte (não se degrada, não se desfaz). Mas se considerado o volume nos aterros sanitários, temos que concordar que o vidro é o campeão em entulhos, até por que não pode ser compactado como o papel, se feito isso se transforma em perigosos cacos cortantes. Resultado: o vidro pode se acumular no ambiente ao ponto de não ter espaço suficiente para comportá-lo, é o que ocorre em países que não tem planejamento.</string>
+    <string name="text4_vidro">Um quilo de vidro quebrado dá origem a exatamente um quilo de vidro novo, e a maior vantagem é que o vidro pode ser reciclado MUITAS vezes.</string>
+    <string name="text5_vidro">Atualmente estima-se que mais de 40% das embalagens de vidro produzidas no Brasil são de material reciclado, a expectativa é que este número aumente. Para isso precisamos colaborar adquirindo o hábito de separar o lixo. Coloque os utensílios de vidro separados em caixas de papelão e encaminhe para a coleta seletiva de sua cidade.</string>
+    <string name="text_fonte_vidro">fontes: https://brasilescola.uol.com.br/quimica/reciclagem-vidro.htm</string>
+
+    <string name="text1_plastico">O plástico é depositado nos contentores de cor vermelha.</string>
+    <string name="text2_plastico">Exemplo de lixos desse tipo: potes de plástico, embalagens de salgadinho, copos plásticos, garrafas pet, embalagens de plástico, sacolas de plástico, tudo de plástico!</string>
+    <string name="text3_plastico">Os plásticos são geralmente reciclados mecanicamente: são separados, limpos, triturados, derretidos e remodelados. Cada vez que o plástico é reciclado dessa forma, sua qualidade diminui</string>
+    <string name="text4_plastico">O plástico reciclado, de qualidade inferior, muitas vezes se torna inadequado para uso em embalagens de alimentos, e a maioria dos plásticos pode ser reciclada um número bastante limitado de vezes antes de se degradar a ponto de se tornar inutilizável.</string>
+    <string name="text5_plastico">A indústria emergente de reciclagem química tem como objetivo evitar esse problema, fragmentando o plástico em seus blocos de construção químicos, que podem então ser usados como combustíveis ou para fabricar novos plásticos.</string>
+    <string name="text_fonte_plastico">fontes: https://www.bbc.com/portuguese/vert-fut-57356175#:~:text=Os%20pl%C3%A1sticos%20s%C3%A3o%20geralmente%20reciclados,dessa%20forma%2C%20sua%20qualidade%20diminui.</string>
+
+    <string name="text1_papel">O papel/papelão é depositado nos contentores de cor azul.</string>
+    <string name="text2_papel">Exemplo de lixos desse tipo: folhas de caderno, copos de papel, papelão, revistas, livros, jornais, listas telefônicas, cadernos, cartolinas, embalagens longa-vida, livros, etc.</string>
+    <string name="text3_papel">A reciclagem do papel é realizada pela formação de uma pasta com o papel a ser reciclado e água. Essa pasta é submetida a um processo de compactação e secagem.</string>
+    <string name="text4_papel">Porque reciclar:\n Redução da incidência de desmatamento para a produção do papel;\n
+        Diminuição da poluição de solo;\n
+        Diminuição da poluição de lençóis freáticos;\n
+        Diminuição do valor comercial do papel;\n
+        Redução do volume de lixo descartado.</string>
+    <string name="text5_papel">A maior parte do papel recolhido para a reciclagem é formada por sobras de papel que não apresentam nada impresso. Essas sobras de papel são denominadas de aparas, e a cor e a textura do papel reciclado dependem dos papéis recolhidos para realização do processo.</string>
+    <string name="text_fonte_papel">fontes: https://mundoeducacao.uol.com.br/quimica/reciclagem-papel.htm</string>
+
+    <string name="text1_metal">O metal é depositado nos contentores de cor amarela.</string>
+    <string name="text2_metal">Exemplo de lixos desse tipo: portões, latas de bebidas, tampinhas de garrafas, pregos, canos, panelas sem cabo, bandejas metálicas, arames, fios de cobres e embalagens metálicas</string>
+    <string name="text3_metal">O material já separado é derretido e transformado em novos produtos</string>
+    <string name="text4_metal">Especialistas dizem que são quatro os principais metais que podem ser reciclados: alumínio, ferro, aço e cobre. No Brasil, ressalta-se que quanto ao alumínio, o que mais se aproveita são latinhas, 98% delas são recicladas.</string>
+    <string name="text5_metal">Há uma grande vantagem na reciclagem de metais: nas fases normais de redução do minério em metal há um grande consumo de energia, e para esse processo é necessário um transporte de alto volume de minério e instalações caras, destinadas à produção em grande escala. Com a reciclagem, este processo é barateado.</string>
+    <string name="text_fonte_metal">https://portais.univasf.edu.br/sustentabilidade/noticias-sustentaveis/qual-e-o-processo-de-reciclagem-do-metal#:~:text=Como%20%C3%A9%20feita%20a%20reciclagem%3F&amp;text=O%20material%20j%C3%A1%20separado%20%C3%A9,%2C%2098%25%20delas%20s%C3%A3o%20recicladas.</string>
+
+    <string name="text1_organico">O lixo orgânico é depositado nos contentores de cor marrom.</string>
+    <string name="text2_organico">Exemplo de lixos desse tipo: restos de alimento, folhas, sementes, restos de carne, ossos, entre outros. O lixo orgânico ou resíduo orgânico é um tipo de lixo de origem biológica (animal ou vegetal)</string>
+    <string name="text3_organico">[…] a reciclagem do lixo orgânico é de suma importância e pode estar relacionada com o processo de compostagem e ainda com a produção de energia. No primeiro caso, ele é usado como adubo natural e no segundo, com a produção de biogás, um biocombustível composto principalmente de gás metano (CH4) e gás carbônico (CO2). Depois de coletado pelo serviço público, geralmente o lixo orgânico é levados para locais próprios chamados de aterros sanitários.</string>
+    <string name="text4_organico">O tratamento de lixo orgânico nesses locais é realizado através da captação do chorume, um líquido mau cheiroso, escuro e viscoso produzido pela decomposição de matéria orgânica. Dessa maneira, os solos dos aterros são preparados através de um sistema de impermeabilização o qual drena o chorume, posto que ele polui o solo, as águas subterrâneas e os rios. Além disso, está propenso a proliferação de animais e de doenças.</string>
+    <string name="text5_organico">Com a decomposição de resíduos orgânicos é produzido o metano (CH4), um gás tóxico incolor e inodoro, que contribui para o aumento do efeito estufa no planeta. No entanto, o metano é matéria prima para a produção do biogás nas Usinas Termoelétricas, sendo uma boa alternativa de fonte renovável.</string>
+    <string name="text_fonte_organico">fontes: https://www.todamateria.com.br/lixo-organico/</string>
+
+    <string name="text1_nao_reciclavel">O lixo não reciclável é depositado nos contentores de cor cinza.</string>
+    <string name="text2_nao_reciclavel">Exemplo de lixos desse tipo: Papéis Plastificados, Papéis Sanitários (papel higiênico), Etiquetas adesivas, Papéis engordurados, Papel carbono, Papéis Parafinados, Fotografias, Papel celofane, Bitucas de Cigarros, Guardanapos, etc.</string>
+    <string name="text3_nao_reciclavel">Materiais não recicláveis são aqueles constituídos por substâncias difíceis de se separar e cujos benefícios do processo de reciclagem não superam os custos. O grande volume de descarte desse tipo de resíduo tornou-se um problema ambiental, haja vista a demora na decomposição e os efeitos químicos e biológicos no ecossistema.</string>
+    <string name="text4_nao_reciclavel">Para solucionar essa questão, é necessário reduzir, reutilizar e, quando não for possível nenhuma das duas opções, é imprescindível o descarte adequado para assim reduzir os impactos ambientais.</string>
+    <string name="text5_nao_reciclavel">Papéis não recicláveis: papel-carbono, fotografia, papel-toalha, papel higiênico, guardanapos utilizados, papéis metalizados, adesivos, etiquetas, papéis plastificados ou revestidos com parafina, papel celofane, papel vegetal.
+        \nVidros não recicláveis: frascos de medicamentos ou de produtos químicos, frascos de reagentes tóxicos, cerâmicas, lâmpadas, espelhos, cristais e vidros temperados planos.
+        \nPlásticos não recicláveis: embalagens metalizadas, plásticos do tipo celofane, plásticos termofixos (utilizados na indústria de eletrônicos) e acrílicos.
+        \nMetais não recicláveis: esponja de aço, grampos de papel e latas de embalagem de produtos químicos (tintas, medicamentos, agrotóxicos).</string>
+    <string name="text_fonte_nao_reciclavel">fontes: https://brasilescola.uol.com.br/quimica/materiais-que-nao-sao-reciclaveis.htm</string>
+
+    <string name="text1_madeira">A madeira é depositada nos contentores de cor preta.</string>
+    <string name="text2_madeira">Exemplo de lixos desse tipo: Galhos de árvores, Caixas, Restos de Construção, Móveis, Artefatos e objetos de madeira, Palitos de dente ou sorvete (limpos), Resíduos Industriais de madeira, etc. Ao descartar madeira, retirar todos os pregos, parafusos ou metais cortantes.</string>
+    <string name="text3_madeira">A madeira é um material orgânico, por isso, não é possível fazer sua reciclagem. A reciclagem consiste em retornar um material à sua forma original após passar por processos artesanais ou industriais. Por isso, a madeira pode somente ser reutilizada para fabricação de outras peças de madeira. Essa reutilização se confunde popularmente com a reciclagem de madeira.</string>
+    <string name="text4_madeira">Desde sua origem, quando a madeira é retirada das florestas, ela gera resíduos. O mesmo ocorre quando é transportada ou ainda quando é trabalhada nas serrarias e na indústria. Estes resíduos podem ser aproveitados sendo utilizados de forma criativa e sustentável como pallets e objetos para transporte de mercadorias ou ainda como fonte de energia, a biomassa.</string>
+    <string name="text5_madeira">Sendo biodegradável, a madeira se decompõe em média em 6 meses sendo que a madeira pintada leva até 15 anos. Mesmo se decompondo rapidamente em seu estado natural ela não deve ir para lixões e aterros sanitários. Quando isso ocorre significa que novas árvores serão derrubadas para fazerem novos produtos que poderiam ter sido feitos com a madeira já utilizada. Então não é uma questão de impacto no meio-ambiente após o uso da madeira, mas sim, de impacto direto nas florestas, na origem do material.</string>
+    <string name="text_fonte_madeira">fontes: https://recykloo.com.br/descarte-e-reciclagem-da-madeira/elementos-de-madeira/#:~:text=A%20madeira%20%C3%A9%20um%20material,de%20outras%20pe%C3%A7as%20de%20madeira.</string>
+
+    <string name="text1_perigoso">Resíduos perigosos são depositados nos contentores de cor laranja.</string>
+    <string name="text2_perigoso">Exemplo de lixos desse tipo: medicamentos, resíduos de saúde (hospitais e farmácias), resíduos da indústria, resíduos eletroeletrônicos (pilhas, baterias, lâmpadas fluorescentes, computadores, televisores), tintas, solventes, pesticidas, inseticidas, herbicidas, óleos lubrificantes, fluídos de freio, aerossóis em geral, bitucas de cigarro, entre outros.</string>
+    <string name="text3_perigoso">Tais resíduos não devem ser descartados no lixo comum, pois a destinação desses itens contempla etapas tais como descontaminação, autoclave, incineração e a destinação a aterros industriais controlados.</string>
+    <string name="text4_perigoso">Pilhas e pequenas baterias podem ser descartadas em coletores específicos localizados em lojas, mercados, etc. As lâmpadas podem ser devolvidas ao revendedor ou entregues em postos de coleta. Verifique abaixo qual o descarte adequado de acordo com o tipo de lâmpada.</string>
+    <string name="text5_perigoso">lâmpadas de LED, incandescentes e halógenas: De acordo com o Ecycle, lâmpadas de LED, incandescentes e halógenas são parcialmente recicláveis e, por isso, devem ser devolvidas ao fornecedor ou depositadas em posto de coleta disponíveis em lojas e supermercados, a fim de que possam ser encaminhadas para a reciclagem especializada:
+        \n1. Utilize uma caixa (que já seria destinada à reciclagem, como uma caixa de sapatos, por exemplo) para o armazenamento das lâmpadas;
+        \n2. Coloque as lâmpadas dentro dessa caixa e aguarde até que ela encha;
+        \n3. Localize um posto de coleta próximo a você para a destinação desses resíduos ou entre em contato com a prefeitura;
+        \n\nLâmpadas fluorescentes: As lâmpadas fluorescentes sem uso devem ser devolvidas ao fornecedor e o acondicionamento é igual ao realizado para as demais lâmpadas (veja acima), desde que não estejam quebradas.
+        \nSe a lâmpada quebrar, recomenda-se afastar crianças e animais do ambiente; manter o ambiente ventilado por 15 minutos antes da limpeza; usar luvas durante o procedimento; e, descartar peças de roupa e tecidos que tenham entrado em contato com o mercúrio. Caso a pessoa tenha se cortado, recomenda-se buscar assistência médica.</string>
+    <string name="text_fonte_perigoso">fontes: https://www.tjsc.jus.br/web/gestao-socioambiental/descarte-de-residuos-potencialmente-perigosos</string>
+
+    <string name="text1_hospitalar">O lixo hospitalar é depositado nos contentores de cor branca.</string>
+    <string name="text2_hospitalar">Exemplo de lixos desse tipo: materiais descartáveis como luvas, seringas, algodão, gazes, bem como órgãos, tecidos, medicação, vacinas vencidas, materiais cortantes, dentre outros</string>
+    <string name="text3_hospitalar">O lixo hospitalar ou resíduos de serviço de saúde (RSS) são os materiais descartados pelos estabelecimentos de saúde sejam hospitais, clínicas, laboratórios, ambulatórios, farmácias, postos de saúde, necrotérios, centros de pesquisa, etc.</string>
+    <string name="text4_hospitalar">O descarte dos lixos hospitalares deve ser feito de maneira adequada, visto a quantidade de bactérias e vírus (resíduos infectantes) que apresentam, pois estes podem levar a transmissão de doenças infecciosas. Além disso, os remédios contêm sustâncias tóxicas e radioativas que podem contaminar e alterar a qualidade do solo e a água.</string>
+    <string name="text5_hospitalar">Portanto, mesmo em casa, não devemos descartar os medicamentos vencidos, pois segundo a coleta seletiva, eles são levados aos aterros sanitários, o que pode prejudicar a vida das pessoas que coletam o lixo, bem como contaminar a área. Nesse caso, algumas farmácias contam com o descarte de medicamentos que não serão mais utilizados.</string>
+    <string name="text_fonte_hospitalar">fontes: https://www.todamateria.com.br/lixo-hospitalar/</string>
+</resources>

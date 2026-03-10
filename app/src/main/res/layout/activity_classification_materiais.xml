@@ -1,0 +1,129 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#15473A"
+    android:padding="16dp"
+    tools:context=".ClassificationGuideActivity">
+
+
+    <LinearLayout
+        android:id="@+id/linearLayoutClassificationGuideTop"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <ImageButton
+            android:id="@+id/botaoVoltar"
+            android:layout_width="0dp"
+            android:layout_weight="1"
+            android:layout_height="wrap_content"
+            android:backgroundTint="@android:color/transparent"
+            android:src="@drawable/_icon__arrow_ios_back_" />
+
+        <TextView
+            android:id="@+id/textViewTituloMaterial"
+            android:layout_width="0dp"
+            android:layout_weight="10"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:textAlignment="center"
+            android:text="Vidros"
+            android:textColor="@color/white"
+            android:textSize="31sp" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:orientation="vertical"
+        app:layout_constraintTop_toBottomOf="@id/linearLayoutClassificationGuideTop">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/textView1"
+                android:text="texto1"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_14"
+                android:layout_marginVertical="20dp"
+                android:backgroundTint="@color/white"
+                android:padding="16dp"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textView2"
+                android:text="texto2"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_14"
+                android:layout_marginVertical="20dp"
+                android:padding="16dp"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textView3"
+                android:text="texto3"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_14"
+                android:layout_marginVertical="20dp"
+                android:backgroundTint="#FFE45B"
+                android:padding="16dp"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textView4"
+                android:text="texto4"
+                android:textColor="@color/black"
+                android:backgroundTint="@color/white"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_14"
+                android:layout_marginVertical="20dp"
+                android:padding="16dp"
+                android:layout_gravity="center"/>
+
+
+            <TextView
+                android:id="@+id/textView5"
+                android:text="texto5"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_14"
+                android:layout_marginVertical="20dp"
+                android:padding="16dp"
+                android:layout_gravity="center"/>
+
+            <TextView
+                android:id="@+id/textViewFonte"
+                android:text="fonte"
+                android:textColor="@color/black"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/rectangle_14"
+                android:layout_marginVertical="20dp"
+                android:backgroundTint="#FFE45B"
+                android:padding="16dp"
+                android:layout_gravity="center"/>
+
+        </LinearLayout>
+
+    </ScrollView>
+</androidx.constraintlayout.widget.ConstraintLayout>
